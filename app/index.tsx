@@ -1,7 +1,8 @@
 /** @format */
 
-import { StatusBar } from "expo-status-bar";
-import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import ContentView from "@/components/ContentView";
+import { Link } from "expo-router";
+import { StyleSheet, Text, TouchableOpacity } from "react-native";
 import Animated, {
   useAnimatedStyle,
   useSharedValue,
@@ -39,8 +40,7 @@ export default function Index() {
   };
 
   return (
-    <View style={style.container}>
-      <StatusBar style="auto" />
+    <ContentView>
       <Animated.View
         onTouchStart={() => {
           scale.value = withTiming(2);
@@ -56,17 +56,14 @@ export default function Index() {
       <TouchableOpacity style={style.button} onPress={onPress}>
         <Text style={style.buttonLabel}>Press Me</Text>
       </TouchableOpacity>
-    </View>
+      <Link href="/pan-gesture">
+        <Text style={style.nextRoute}>Go to Pan Gesture</Text>
+      </Link>
+    </ContentView>
   );
 }
 
 const style = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
-    position: "relative",
-  },
   square: {
     width: 100,
     height: 100,
@@ -93,5 +90,10 @@ const style = StyleSheet.create({
     fontWeight: "bold",
     fontSize: 16,
     textAlign: "center",
+  },
+  nextRoute: {
+    marginTop: 20,
+    color: "blue",
+    fontSize: 16,
   },
 });
