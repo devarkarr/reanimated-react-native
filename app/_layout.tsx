@@ -7,14 +7,19 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 export default function RootLayout() {
   return (
     <>
-      <StatusBar style="auto" />
-
       <GestureHandlerRootView style={{ flex: 1 }}>
+        <StatusBar style="auto" />
+
         <Stack
           screenOptions={{
             headerShown: false,
           }}
-        />
+        >
+          <Stack.Screen name="index" />
+          <Stack.Screen name="bouncing-square" />
+          <Stack.Screen name="spatial-tab-gesture" />
+          <Stack.Screen name="pan-gesture" />
+        </Stack>
       </GestureHandlerRootView>
     </>
   );

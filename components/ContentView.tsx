@@ -2,12 +2,13 @@
 
 import React from "react";
 import { StyleSheet, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 type Props = {
   children: React.ReactNode;
 };
 const ContentView = ({ children }: Props) => {
-  return <View style={style.container}>{children}</View>;
+  return <SafeAreaView style={style.container}>{children}</SafeAreaView>;
 };
 
 export default ContentView;

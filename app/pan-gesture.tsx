@@ -46,7 +46,7 @@ const PenGesture = () => {
       return "lightgreen";
     }
     if (translateY.value > 0) {
-      return "white ";
+      return "white";
     }
     if (translateY.value < 0) {
       return "black";
