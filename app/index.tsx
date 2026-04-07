@@ -63,4 +63,8 @@ const data = [
     label: "Spatial Tab Gesture",
     href: "spatial-tab-gesture",
   },
+  {
+    label: "Parallax Animation",
+    href: "parallax-animation",
+  },
 ];

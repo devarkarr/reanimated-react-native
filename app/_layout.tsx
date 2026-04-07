@@ -14,12 +14,7 @@ export default function RootLayout() {
           screenOptions={{
             headerShown: false,
           }}
-        >
-          <Stack.Screen name="index" />
-          <Stack.Screen name="bouncing-square" />
-          <Stack.Screen name="spatial-tab-gesture" />
-          <Stack.Screen name="pan-gesture" />
-        </Stack>
+        ></Stack>
       </GestureHandlerRootView>
     </>
   );
